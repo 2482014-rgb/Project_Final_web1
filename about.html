@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About - Bela Sinaga</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    // HAMBURGER MENU (RESPONSIVE)
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("hidden");
+    }
+  </script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gradient-to-br from-blue-50 to-indigo-100">
+
+  <!-- NAVBAR RESPONSIVE -->
+  <header class="bg-white/90 backdrop-blur shadow sticky top-0 z-20">
+    <nav class="max-w-7xl mx-auto p-6 flex justify-between items-center">
+
+      <!-- LOGO -->
+      <a href="index.html" class="text-3xl lg:text-4xl font-extrabold text-indigo-700">Bela Sinaga</a>
+
+      <!-- HAMBURGER (mobile) -->
+      <button onclick="toggleMenu()" class="md:hidden text-indigo-700 text-3xl">
+        ☰
+      </button>
+
+      <!-- NAV MENU -->
+      <ul id="navMenu"
+          class="hidden md:flex flex-col md:flex-row gap-6 lg:gap-10 text-lg lg:text-xl font-semibold
+                 absolute md:static bg-white md:bg-transparent w-full md:w-auto left-0 top-full p-6 md:p-0
+                 shadow md:shadow-none">
+
+        <li><a href="index.html" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="about.html" class="text-indigo-700 underline">About</a></li>
+        <li><a href="gallery.html" class="hover:text-indigo-600">Gallery</a></li>
+        <li><a href="calculator.html" class="hover:text-indigo-600">Calculator</a></li>
+        <li><a href="register.html" class="hover:text-indigo-600">Registration</a></li>
+
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto flex-1 p-6 sm:p-10 lg:p-14">
+
+    <!-- TITLE -->
+    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-indigo-800 text-center mb-10 lg:mb-14">
+      About Me
+    </h1>
+
+    <!-- ABOUT CONTENT -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+      <!-- FOTO -->
+      <div class="flex justify-center">
+        <img src="images/bela.jpeg" alt="Foto Bela Sinaga"
+             class="w-56 h-56 sm:w-72 sm:h-72 lg:w-96 lg:h-96 rounded-2xl object-cover shadow-2xl border-4 border-white">
+      </div>
+
+      <!-- DESKRIPSI -->
+      <div>
+        <h2 class="text-3xl sm:text-4xl font-bold text-indigo-700 mb-4">Halo, Saya Bela Sinaga</h2>
+
+        <p class="text-lg sm:text-xl text-gray-700 leading-relaxed">
+          Saya seorang <span class="font-semibold text-indigo-700">Mahasiswa Sistem Informasi</span> 
+          yang memiliki minat dalam dunia bisnis, kreativitas, dan pengembangan diri.
+        </p>
+
+        <p class="mt-4 text-lg sm:text-xl text-gray-700 leading-relaxed">
+          Saya percaya bahwa kerja keras, konsistensi, dan kreativitas adalah fondasi 
+          yang membawa seseorang pada kesuksesan di dunia profesional.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- INFO CARDS -->
+    <section class="mt-16 grid sm:grid-cols-2 md:grid-cols-3 gap-8 lg:gap-10">
+
+      <!-- CARD 1 -->
+      <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold text-indigo-700 mb-3">Informasi Pribadi</h3>
+        <ul class="text-gray-700 text-lg space-y-1">
+          <li><strong>Nama:</strong> Bela Sinaga</li>
+          <li><strong>Umur:</strong> 20</li>
+          <li><strong>Jurusan:</strong> Sistem Informasi</li>
+          <li><strong>Universitas:</strong> Universitas Advent Indonesia</li>
+        </ul>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold text-indigo-700 mb-3">Hobi</h3>
+        <ul class="text-gray-700 text-lg space-y-1">
+          <li>• Membaca</li>
+          <li>• Coding</li>
+          <li>• Design</li>
+          <li>• Fotografi</li>
+        </ul>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <h3 class="text-2xl font-bold text-indigo-700 mb-3">Skill</h3>
+        <ul class="text-gray-700 text-lg space-y-1">
+          <li>• HTML, CSS, JavaScript</li>
+          <li>• Tailwind CSS</li>
+          <li>• UI/UX Design</li>
+          <li>• Editing Foto/Video</li>
+        </ul>
+      </div>
+
+    </section>
+
+    <!-- STORY SECTION -->
+    <section class="mt-20 bg-white p-8 sm:p-10 rounded-2xl shadow-2xl">
+      <h2 class="text-3xl sm:text-4xl font-bold text-indigo-700 mb-4">My Story</h2>
+
+      <p class="text-lg sm:text-xl text-gray-700 leading-relaxed">
+        Minat saya terhadap teknologi dimulai sejak SMA. Awalnya saya suka desain dan editing,
+        kemudian berkembang ke dunia coding dan bisnis digital. Saya ingin terus maju, berkembang,
+        serta menjadi pribadi yang profesional di bidang IT dan bisnis.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- FOOTER RESPONSIVE -->
+  <footer class="bg-white/90 py-6 sm:py-8 mt-20 border-t text-center text-base sm:text-lg font-semibold">
+    © 2025 - Bela Sinaga
+  </footer>
+
+</body>
+</html>

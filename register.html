@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Registration - Bela Sinaga</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("hidden");
+    }
+  </script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gradient-to-br from-blue-50 to-indigo-100">
+
+  <!-- NAVBAR RESPONSIVE -->
+  <header class="bg-white/90 backdrop-blur shadow sticky top-0 z-20">
+    <nav class="max-w-7xl mx-auto p-6 flex justify-between items-center">
+
+      <!-- LOGO -->
+      <a href="index.html" class="text-3xl lg:text-4xl font-extrabold text-indigo-700">Bela Sinaga</a>
+
+      <!-- HAMBURGER BUTTON -->
+      <button onclick="toggleMenu()" class="md:hidden text-indigo-700 text-3xl">
+        ☰
+      </button>
+
+      <!-- NAV MENU -->
+      <ul id="navMenu"
+          class="hidden md:flex flex-col md:flex-row gap-6 lg:gap-10 text-lg lg:text-xl font-semibold
+                 absolute md:static w-full md:w-auto left-0 top-full bg-white md:bg-transparent
+                 p-6 md:p-0 shadow md:shadow-none">
+
+        <li><a href="index.html" class="hover:text-indigo-600">Home</a></li>
+        <li><a href="about.html" class="hover:text-indigo-600">About</a></li>
+        <li><a href="gallery.html" class="hover:text-indigo-600">Gallery</a></li>
+        <li><a href="calculator.html" class="hover:text-indigo-600">Calculator</a></li>
+        <li><a href="register.html" class="text-indigo-700 underline">Registration</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto flex-1 p-6 sm:p-10 lg:p-14">
+
+    <h1 class="text-4xl sm:text-5xl font-extrabold text-center text-indigo-800 mb-10">
+      Form Registrasi Mahasiswa
+    </h1>
+
+    <!-- FORM CONTAINER -->
+    <div class="max-w-xl mx-auto bg-white p-8 sm:p-10 rounded-2xl shadow-xl">
+
+      <form id="regForm" class="space-y-6" novalidate>
+
+        <!-- First Name -->
+        <div>
+          <label class="block font-semibold text-lg">First Name</label>
+          <input type="text" id="firstName" maxlength="40"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errFirst">
+            First name harus diisi (maks 40 karakter).
+          </p>
+        </div>
+
+        <!-- Last Name -->
+        <div>
+          <label class="block font-semibold text-lg">Last Name</label>
+          <input type="text" id="lastName" maxlength="40"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errLast">
+            Last name harus diisi (maks 40 karakter).
+          </p>
+        </div>
+
+        <!-- NIM -->
+        <div>
+          <label class="block font-semibold text-lg">NIM</label>
+          <input type="text" id="nim" maxlength="7"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errNim">
+            NIM harus numeric dan maksimal 7 digit.
+          </p>
+        </div>
+
+        <!-- Phone -->
+        <div>
+          <label class="block font-semibold text-lg">Phone Number</label>
+          <input type="text" id="phone" maxlength="15"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errPhone">
+            Phone harus numeric dan maksimal 15 digit.
+          </p>
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="block font-semibold text-lg">Email UNAI</label>
+          <input type="email" id="email" placeholder="nama@unai.edu"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errEmail">
+            Email harus valid dan berakhiran @unai.edu.
+          </p>
+        </div>
+
+        <!-- Password -->
+        <div>
+          <label class="block font-semibold text-lg">Password</label>
+          <input type="password" id="password" maxlength="16"
+            class="w-full border rounded-lg p-3 text-lg focus:ring-indigo-300 focus:border-indigo-600">
+          <p class="text-sm text-red-600 hidden" id="errPass">
+            Password 8–16 karakter, minimal 1 huruf besar, 1 huruf kecil, 1 angka, tanpa simbol.
+          </p>
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+        <div class="text-center">
+          <button type="submit"
+            class="px-10 py-3 bg-indigo-600 text-white text-lg font-bold rounded-lg shadow hover:bg-indigo-700 transition">
+            Submit
+          </button>
+        </div>
+
+      </form>
+
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white/90 py-6 sm:py-8 mt-20 border-t text-center text-base sm:text-lg font-semibold">
+    © 2025 - Bela Sinaga
+  </footer>
+
+  <!-- VALIDATION SCRIPT -->
+  <script>
+    const form = document.getElementById("regForm");
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      let valid = true;
+
+      const first = document.getElementById("firstName").value.trim();
+      const last = document.getElementById("lastName").value.trim();
+      const nim = document.getElementById("nim").value.trim();
+      const phone = document.getElementById("phone").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const pass = document.getElementById("password").value.trim();
+
+      if (first === "" || first.length > 40) {
+        valid = false; document.getElementById("errFirst").classList.remove("hidden");
+      } else document.getElementById("errFirst").classList.add("hidden");
+
+      if (last === "" || last.length > 40) {
+        valid = false; document.getElementById("errLast").classList.remove("hidden");
+      } else document.getElementById("errLast").classList.add("hidden");
+
+      if (!/^[0-9]{1,7}$/.test(nim)) {
+        valid = false; document.getElementById("errNim").classList.remove("hidden");
+      } else document.getElementById("errNim").classList.add("hidden");
+
+      if (!/^[0-9]{1,15}$/.test(phone)) {
+        valid = false; document.getElementById("errPhone").classList.remove("hidden");
+      } else document.getElementById("errPhone").classList.add("hidden");
+
+      const emailPattern = /^[a-zA-Z0-9.]+@unai\.edu$/;
+      if (!emailPattern.test(email)) {
+        valid = false; document.getElementById("errEmail").classList.remove("hidden");
+      } else document.getElementById("errEmail").classList.add("hidden");
+
+      const passPattern = /^(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])[A-Za-z0-9]{8,16}$/;
+      if (!passPattern.test(pass)) {
+        valid = false; document.getElementById("errPass").classList.remove("hidden");
+      } else document.getElementById("errPass").classList.add("hidden");
+
+      if (valid) {
+        alert("Registration Successful");
+        form.reset();
+      }
+    });
+  </script>
+
+</body>
+</html>

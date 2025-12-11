@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home - Bela Sinaga</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("navMenu").classList.toggle("hidden");
+    }
+  </script>
+</head>
+
+<body class="min-h-screen flex flex-col bg-gradient-to-br from-blue-50 to-indigo-100">
+
+  <!-- NAVBAR RESPONSIVE -->
+  <header class="bg-white/90 backdrop-blur shadow sticky top-0 z-20">
+    <nav class="max-w-7xl mx-auto p-6 flex justify-between items-center">
+      
+      <!-- LOGO -->
+      <a href="index.html" class="text-3xl lg:text-4xl font-extrabold text-indigo-700 tracking-wide">
+        Bela Sinaga
+      </a>
+
+      <!-- HAMBURGER BUTTON (mobile) -->
+      <button onclick="toggleMenu()" class="md:hidden text-indigo-700 text-3xl">
+        ☰
+      </button>
+
+      <!-- NAVIGATION MENU -->
+      <ul id="navMenu"
+          class="hidden md:flex flex-col md:flex-row gap-6 lg:gap-10 text-lg lg:text-xl font-semibold 
+                 absolute md:static bg-white md:bg-transparent left-0 top-full w-full md:w-auto 
+                 p-6 md:p-0 shadow md:shadow-none">
+
+        <li><a href="index.html" class="text-indigo-700 underline">Home</a></li>
+        <li><a href="about.html" class="hover:text-indigo-600">About</a></li>
+        <li><a href="gallery.html" class="hover:text-indigo-600">Gallery</a></li>
+        <li><a href="calculator.html" class="hover:text-indigo-600">Calculator</a></li>
+        <li><a href="register.html" class="hover:text-indigo-600">Registration</a></li>
+      </ul>
+
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="max-w-7xl mx-auto flex-1 p-6 sm:p-10 lg:p-14">
+
+    <!-- HERO SECTION -->
+    <section class="flex flex-col md:flex-row items-center gap-10 lg:gap-16">
+
+      <!-- FOTO -->
+      <div class="flex justify-center w-full md:w-1/2">
+        <img src="images/bela.jpeg" alt="Foto Bela Sinaga"
+             class="w-56 h-56 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 
+                    object-cover rounded-full shadow-2xl border-4 border-white">
+      </div>
+
+      <!-- TEKS HERO -->
+      <div class="md:w-1/2">
+
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-indigo-800 leading-tight">
+          Halo, Saya <span class="text-indigo-600">Bela Sinaga</span>
+        </h1>
+
+        <p class="mt-5 text-lg sm:text-xl text-gray-700 leading-relaxed">
+          Saya adalah <span class="font-semibold text-indigo-700">Mahasiswa Sistem Informasi</span> 
+          di Universitas Advent Indonesia. Website ini dibuat untuk menampilkan profil dan perjalanan
+          profesional saya.
+        </p>
+
+        <!-- BUTTONS -->
+        <div class="mt-8 flex gap-5">
+
+          <a href="about.html"
+             class="px-7 sm:px-8 py-3 bg-indigo-600 text-white text-lg font-semibold rounded-lg shadow 
+                    hover:bg-indigo-700 transition">
+            Tentang Saya
+          </a>
+
+          <a href="gallery.html"
+             class="px-7 sm:px-8 py-3 bg-white border border-indigo-600 text-indigo-700 text-lg 
+                    font-semibold rounded-lg shadow hover:bg-indigo-50 transition">
+            Lihat Portfolio
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- SKILL / EXPERIENCE / PROFESSIONALISM -->
+    <section class="mt-20">
+
+      <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-center text-indigo-800 mb-12">
+        Skill • Pengalaman • Profesionalisme
+      </h2>
+
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8 lg:gap-12">
+
+        <!-- CARD 1 -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+          <h3 class="text-xl sm:text-2xl font-bold text-indigo-700">Skill Utama</h3>
+          <p class="mt-3 text-gray-600 text-lg">
+            HTML, CSS, Bisnis. Saya terus belajar dan mengembangkan kemampuan baru setiap hari.
+          </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+          <h3 class="text-xl sm:text-2xl font-bold text-indigo-700">Pengalaman</h3>
+          <p class="mt-3 text-gray-600 text-lg">
+            Setahun bekerja membuat saya memahami pentingnya kerja sama tim dan tanggung jawab.
+          </p>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="bg-white p-6 sm:p-8 rounded-2xl shadow-lg hover:shadow-2xl transition">
+          <h3 class="text-xl sm:text-2xl font-bold text-indigo-700">Profesionalisme</h3>
+          <p class="mt-3 text-gray-600 text-lg">
+            Pantang menyerah, cepat beradaptasi, dan selalu berusaha memberikan hasil terbaik.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-white/90 py-6 sm:py-8 mt-20 border-t text-center text-base sm:text-lg font-semibold">
+    © 2025 - Bela Sinaga
+  </footer>
+
+</body>
+</html>
